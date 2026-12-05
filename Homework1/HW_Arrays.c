@@ -8,7 +8,7 @@ int calculateSum(int array[], int size);
 float calculateAverage(int array[], int size);
 void reverseValues(int array[], int size);
 
-int main(void) 
+int main() 
 {
   int array[NUM_OF_ELEMENTS];
   int i;
