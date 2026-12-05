@@ -1,4 +1,4 @@
-arrays.c — your complete, commented source file
+//arrays.c — your complete, commented source file
 
 #include <stdio.h>
 #define NUM_OF_ELEMENTS 10
